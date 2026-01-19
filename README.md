@@ -1,11 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=120&section=header"/>
-
-
 <div align="center">
   <div cellspacing="0" cellpadding="0" style="border: none; border-collapse: none;">
     <tr>
-      <td valign="middle" style="border: none;">
-        <img src="https://media.tenor.com/oVds8Dvp3hsAAAAj/cursed-dino.gif" height="120" alt="fun dino gif" />
+      <td style="border: none;">
+        <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3VqeWNuajhobTRrdG4yMDY1dmN5YXBqM3FjeGtsMTJ3ZTRlYWFjbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/NAq0PgHZIICdpmZsmw/giphy.gif" height="240" alt="fun dino gif" />
       </td>
       <td style="border: none;">
         <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=FFFFFF&width=600&lines=👋+Hi,+I'm+Alisson+Antunes" alt="Typing Animation" />
@@ -72,14 +69,6 @@ System based on CMDBuild for centralized management of building maintenance, inc
 Flutter-based app for continuous medication tracking with reminders and guided exercises, promoting health and well-being.<br>
 *Tech:* Flutter, Firebase
 
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MNAntunes02&theme=darkhub&row=1&column=-1&margin-w=10&margin-h=10" height="140" alt="GitHub Trophies" />
 </div>
 
 ---
