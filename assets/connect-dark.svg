@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52" role="img" aria-label="connect"><title>connect</title><style>
+text{font-family:'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace;fill:#e6e6e6}
+.m{fill:#7d7d85}.r{fill:#39d353}.dim{fill:#3a3a40}
+.b{font-weight:700}
+.u{fill:#0e4429;opacity:.35}
+.l0{fill:#0f1a13}.l1{fill:#0e4429}.l2{fill:#006d32}.l3{fill:#26a641}.l4{fill:#39d353}.a0{fill:#39d353}.a1{fill:#e8e8e8}.a2{fill:#9be9a8}.a3{fill:#0e6b30}.a4{fill:#55555c}
+.s{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop 10.0s infinite both}
+.t{opacity:0;animation:fade 10.0s infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.15)}5%{opacity:1;transform:scale(1.15)}7%,84%{opacity:1;transform:scale(1)}92%,100%{opacity:0;transform:scale(.15)}}
+@keyframes fade{0%{opacity:0}6%,86%{opacity:1}93%,100%{opacity:0}}
+.cur{animation:blink 1s steps(1) infinite}
+.led{animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{50%{opacity:.45}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.s,.t,.cur,.led{animation:none;opacity:1;transform:none}}
+</style><rect width="840" height="52" fill="#000000"/><rect class="s r" x="24.0" y="22.0" width="11.0" height="11.0" rx="2" style="animation-delay:0.00s"/><text class="t b" x="44.0" y="33.0" font-size="17" text-anchor="start" style="animation-delay:0.00s">connect</text><text class="t m" x="130.2" y="33.0" font-size="13" text-anchor="start" style="animation-delay:0.10s">ping --all</text></svg>

@@ -1,0 +1,130 @@
+{
+  "cor": "verde",
+  "github_user": "MNAntunes02",
+  "name": "Alisson Antunes",
+  "lcd": [
+    "ALISSON ANTUNES",
+    "> DEV WEB"
+  ],
+  "tagline": "Desenvolvedor web que cria sites interativos, responsivos e com design limpo",
+  "location": "Brasília, DF",
+  "avatar": "avatar.png",
+  "avatar_zoom": 1.12,
+  "avatar_grid": 48,
+  "about": [
+    "estudando análise de algoritmos com Python",
+    "construindo o DSpace da PGFN com Angular e Java",
+    "mantendo o SIMP do TCU com ExtJS, Java e CMDBuild",
+    "criando o Harmonia-Corpo em Flutter e Firebase",
+    "lançando meu portfólio em Angular e TailwindCSS",
+    "init: desenvolvedor web, Brasília - DF"
+  ],
+  "stack": {
+    "frontend": [
+      "Angular",
+      "TypeScript",
+      "JavaScript",
+      "TailwindCSS",
+      "HTML",
+      "CSS"
+    ],
+    "backend": [
+      "Java",
+      "Spring",
+      "Python"
+    ],
+    "mobile": [
+      "Flutter",
+      "Firebase"
+    ],
+    "infra": [
+      "Docker"
+    ]
+  },
+  "projects": [
+    {
+      "name": "portfolio",
+      "description": "Meu portfólio pessoal, com projetos, stack e contato.",
+      "tags": [
+        "Angular",
+        "TailwindCSS"
+      ],
+      "url": "https://alisson-antunes.web.app"
+    },
+    {
+      "name": "dspace-pgfn",
+      "public": false,
+      "description": "Repositório institucional de pareceres e notas técnicas da PGFN.",
+      "tags": [
+        "Angular",
+        "Java"
+      ],
+      "url": ""
+    },
+    {
+      "name": "simp-tcu",
+      "public": false,
+      "description": "Sistema de manutenção predial do TCU, baseado em CMDBuild.",
+      "tags": [
+        "ExtJS",
+        "Java"
+      ],
+      "url": ""
+    },
+    {
+      "name": "harmonia-corpo",
+      "description": "App para acompanhar medicamentos e fazer exercícios guiados.",
+      "tags": [
+        "Flutter",
+        "Firebase"
+      ],
+      "url": ""
+    },
+    {
+      "name": "let-me-ask-rocketseat",
+      "description": "App de perguntas e respostas entre quem apresenta e o público, feito na NLW da Rocketseat.",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Firebase"
+      ],
+      "url": "https://github.com/MNAntunes02/let-me-ask-rocketseat"
+    },
+    {
+      "name": "nlw-esports",
+      "description": "Site que encontra parceiros para jogar em dupla, inspirado na Rocketseat.",
+      "tags": [
+        "HTML",
+        "CSS"
+      ],
+      "url": "https://github.com/MNAntunes02/nlw-esports"
+    }
+  ],
+  "contacts": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/antunes_alissu/",
+      "handle": "@antunes_alissu"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/alisson-antunes-b150a924a/",
+      "handle": "alisson-antunes"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:alissonam17@gmail.com",
+      "handle": "alissonam17"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.gg/5EZSkCK8",
+      "handle": "meu servidor"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/MNAntunes02",
+      "handle": "MNAntunes02"
+    }
+  ]
+}

@@ -1,91 +1,26 @@
+<!-- Gerado por scripts/build.py — edite config.json, não este arquivo. -->
 <div align="center">
-  <div cellspacing="0" cellpadding="0" style="border: none; border-collapse: none;">
-    <tr>
-      <td style="border: none;">
-        <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3VqeWNuajhobTRrdG4yMDY1dmN5YXBqM3FjeGtsMTJ3ZTRlYWFjbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/NAq0PgHZIICdpmZsmw/giphy.gif" height="240" alt="fun dino gif" />
-      </td>
-      <td style="border: none;">
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=FFFFFF&width=600&lines=👋+Hi,+I'm+Alisson+Antunes" alt="Typing Animation" />
-      </td>
-    </tr>
-  </div>
-</div>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img alt="Alisson Antunes" src="assets/header-dark.svg" width="100%"></picture>
 
-## 💻 About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg"><img alt="about" src="assets/about-dark.svg" width="100%"></picture>
 
-<div align="center">
-  <p>
-    👨‍💻 Web Developer passionate about building interactive and responsive websites.<br>
-    🌱 Always exploring new technologies and improving my skills.<br>
-    🎨 Lover of clean design and smooth user experiences.
-  </p>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img alt="stack" src="assets/stack-dark.svg" width="100%"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img alt="stats" src="assets/stats-dark.svg" width="100%"></picture>
 
-## 📊 GitHub Stats
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg"><img alt="streak" src="assets/streak-dark.svg" width="100%"></picture>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MNAntunes02&show_icons=true&count_private=true&theme=radical&hide_border=true" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MNAntunes02&layout=compact&langs_count=6&theme=radical&hide_border=true" height="150" alt="Top languages" />
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg"><img alt="projects" src="assets/projects-dark.svg" width="100%"></picture>
 
----
+<a href="https://alisson-antunes.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img alt="portfolio" src="assets/project-1-dark.svg" width="49%"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"><img alt="dspace-pgfn" src="assets/project-2-dark.svg" width="49%"></picture>
 
-## 🛠️ Skills
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img alt="simp-tcu" src="assets/project-3-dark.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg"><img alt="harmonia-corpo" src="assets/project-4-dark.svg" width="49%"></picture>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="40" width="52" alt="AngularJS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" width="52" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" width="52" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" width="52" alt="Spring" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" width="52" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="52" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" width="52" alt="Flutter" />
-</div>
+<a href="https://github.com/MNAntunes02/let-me-ask-rocketseat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-5-light.svg"><img alt="let-me-ask-rocketseat" src="assets/project-5-dark.svg" width="49%"></picture></a> <a href="https://github.com/MNAntunes02/nlw-esports"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-6-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-6-light.svg"><img alt="nlw-esports" src="assets/project-6-dark.svg" width="49%"></picture></a>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/connect-light.svg"><img alt="connect" src="assets/connect-dark.svg" width="100%"></picture>
 
-## 🚀 Featured Projects
+<a href="https://www.instagram.com/antunes_alissu/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-1-light.svg"><img alt="Instagram" src="assets/contact-1-dark.svg" width="162"></picture></a> <a href="https://www.linkedin.com/in/alisson-antunes-b150a924a/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-2-light.svg"><img alt="LinkedIn" src="assets/contact-2-dark.svg" width="162"></picture></a> <a href="mailto:alissonam17@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-3-light.svg"><img alt="Email" src="assets/contact-3-dark.svg" width="162"></picture></a> <a href="https://discord.gg/5EZSkCK8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-4-light.svg"><img alt="Discord" src="assets/contact-4-dark.svg" width="162"></picture></a> <a href="https://github.com/MNAntunes02"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-5-light.svg"><img alt="GitHub" src="assets/contact-5-dark.svg" width="162"></picture></a>
 
-<div align="left">
-
-**🙋‍♂️ [Portfolio](https://alisson-antunes.web.app)**
-Interactive portfolio showcasing my projects and experiments. <br>
-*Tech:* Angular, TailwindCSS
-
-**🗂️ DSpace - PGFN (Private)**
-Adaptation of the platform as an institutional repository for managing legal opinions and technical notes, with customized legal metadata and submission workflows, ensuring standardization, security, and document management efficiency.<br>
-*Tech:* Angular, Java
-
-**🏙️ SIMP – TCU (Private)**
-System based on CMDBuild for centralized management of building maintenance, including contract control, performance indicators, and demand workflows.<br>
-*Tech:* Extjs, Java
-
-**📱 Harmonia-Corpo**
-Flutter-based app for continuous medication tracking with reminders and guided exercises, promoting health and well-being.<br>
-*Tech:* Flutter, Firebase
-
-</div>
-
----
-
-## 🌐 Connect with Me
-
-<div align="center">
-  <a href="https://www.instagram.com/antunes_alissu/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35" alt="Instagram" />
-  </a>
-  <a href="https://discord.gg/5EZSkCK8" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" height="35" alt="Discord" />
-  </a>
-  <a href="mailto:alissonam17@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/alisson-antunes-b150a924a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn" />
-  </a>
 </div>
