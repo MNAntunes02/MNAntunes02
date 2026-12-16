@@ -185,10 +185,8 @@ def txt(x, y, s, cls="", size=13, delay=0.0, anchor="start", fill=None, stroke=N
 
 
 def card(theme, h, body, w=W, title=""):
-    t = THEMES[theme]
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
             f'role="img" aria-label="{escape(title)}"><title>{escape(title)}</title>{css(theme)}'
-            f'<rect width="{w}" height="{h}" fill="{t["bg"]}"/>'
             f'{body}</svg>')
 
 
